@@ -31,6 +31,7 @@ npx skills add sorrycc/skills
 |-------|-------------|
 | [ambition](skills/ambition/SKILL.md) | Make a task far more ambitious, then rewrite the prompt. |
 | [create-skill](skills/create-skill/SKILL.md) | Scaffold a new Claude Code skill directory and SKILL.md. |
+| [eval-skill](skills/eval-skill/SKILL.md) | Eval a skill or a change to it with blind runs and cross-family judges, then promote, trim or reject. |
 | [frontend-rails](skills/frontend-rails/SKILL.md) | Build or polish a frontend page with a ready-made theme, then gate it in a browser. [Demo](https://sorrycc.github.io/frontend-rails/examples/) |
 | [go-better](skills/go-better/SKILL.md) | Polish the product in this repo for one round: fix the worst friction with parallel subagents, then merge and push. Repeat with `/loop 2h /go-better`. |
 
