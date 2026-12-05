@@ -1,6 +1,7 @@
 ---
 name: frontend-rails
-description: Build frontend pages (landing pages, app screens and dashboards, HTML reports) that look right and feel right in use, or audit and polish an existing one. Pick a ready-made theme, build with its tokens and components, then let a browser script use the page (hover, press, Tab, every view state, long content) and tell you what to fix. Use when asked to make, redesign, review or polish a web page, UI, dashboard, or HTML artifact.
+description: "Build or polish a frontend page with a ready-made theme, then gate it in a browser. Use for /frontend-rails."
+disable-model-invocation: true
 ---
 
 # frontend-rails

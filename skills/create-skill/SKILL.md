@@ -1,6 +1,6 @@
 ---
 name: create-skill
-description: Scaffold a new Claude Code skill — create the skill directory and a well-formed SKILL.md (frontmatter + instructions). Use when the user wants to "create/new/scaffold a skill", "写个 skill", or "把这个流程做成 skill". First arg "global" saves to ~/.claude/skills, otherwise project ./.claude/skills.
+description: "Scaffold a new Claude Code skill directory and SKILL.md. Use for /create-skill."
 disable-model-invocation: true
 argument-hint: '[global] [skill description...]'
 ---
