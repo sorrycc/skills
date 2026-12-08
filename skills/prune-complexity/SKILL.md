@@ -1,19 +1,15 @@
 ---
 name: prune-complexity
-description: "Question every abstraction and cut lines and branches by 3-10x, with strict types and unions. Use for /prune-complexity."
+description: "Cut accidental complexity 3-10x with strict types, exhaustive unions and behavior-preserving refactors. Use for /prune-complexity."
 disable-model-invocation: true
 ---
 
-Treat every abstraction in the codebase as something that has to justify itself: each module, layer, interface, helper, config option and code path. For each one, ask whether the problem it solves still exists, and delete or merge it if not. Aim to cut lines of code and branches by 10x. A 3x cut is the floor. Anything less means the design hasn't been rethought yet.
+Remove the accidental complexity in this codebase and keep only what's essential. Every module, layer, interface, helper, option and code path has to earn its place. Inline anything that adds indirection without hiding anything. Delete speculative generality: code built for a need that never came. Aim for 10x fewer lines and 10x lower cyclomatic complexity; 3x is the floor.
 
-Model state as discriminated unions so illegal states can't be represented. Use strict types throughout, with no `any`, casts or optional-everything structs. Wherever possible, replace conditionals with data and exhaustive matches.
+Make illegal states unrepresentable. Model state as discriminated unions with exhaustive matching, and parse input into precise types once at the boundary instead of validating it everywhere. Allow no escape hatches: no `any`, casts, unchecked nulls or optional-everything structs.
 
-Look up the current lint rules for AI-written code: duplication, dead code, needless indirection, defensive checks, comment noise. Turn on the strictest set the language supports. Fix what they flag; don't suppress it.
+Turn on the strictest lint config the language has, plus rules aimed at AI-written code: duplication, dead code, needless indirection, defensive checks, comment noise. Fix what they flag; never suppress it.
 
-Before you start, measure LOC and cyclomatic complexity with a tool, and measure them again at the end. To count as proof, the change must:
-- keep the existing tests passing unchanged
-- pass the type checker in strict mode with zero escape hatches
-- pass the linter with zero warnings
-- report before and after numbers for each area
+Make every change a behavior-preserving refactoring. Before you start, pin current behavior with characterization tests at the public boundary, and measure lines and cyclomatic complexity with a tool. You're done when those tests pass, the type checker passes in strict mode, the linter reports zero warnings, and you've reported before and after numbers for each area. Tests of internals you delete can go with them.
 
-Make the changes yourself; don't just list them. Wherever an area can't reach 3x, say what blocks it, such as essential complexity or an external contract, and show the smallest version that's left.
+Make the changes yourself. Where an area can't reach 3x, name what blocks it, such as essential complexity or a public API that callers depend on (Hyrum's Law), and show the smallest version left.
