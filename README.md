@@ -38,6 +38,7 @@ npx skills add sorrycc/skills
 | [prune-complexity](skills/prune-complexity/SKILL.md) | Cut accidental complexity 3-10x with strict types, exhaustive unions and behavior-preserving refactors. |
 | [prune-dead](skills/prune-dead/SKILL.md) | Delete everything with no live path from a real entry point. |
 | [prune-tests](skills/prune-tests/SKILL.md) | Cut the test suite to the smallest set that kills every mutant it kills today. |
+| [review-like-cc](skills/review-like-cc/SKILL.md) | Review a diff for bugs the way Claude Code's /code-review does, with REVIEW.md support. |
 
 ## License
 
