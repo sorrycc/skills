@@ -36,6 +36,7 @@ npx skills add sorrycc/skills
 | [frontend-rails](skills/frontend-rails/SKILL.md) | Build or polish a frontend page with a ready-made theme, then gate it in a browser. [Demo](https://sorrycc.github.io/frontend-rails/examples/) |
 | [go-better](skills/go-better/SKILL.md) | Polish the product in this repo for one round: fix the worst friction with parallel subagents, then merge and push. Repeat with `/loop 2h /go-better`. |
 | [go-faster](skills/go-faster/SKILL.md) | Make an app or website 10-100x faster on every path users wait on, proven by benchmarks. |
+| [ikaga-swarm](skills/ikaga-swarm/SKILL.md) | Split a task across parallel Ikaga workers, have an independent verifier check each one, then merge what passes. |
 | [prune-complexity](skills/prune-complexity/SKILL.md) | Cut accidental complexity 3-10x with strict types, exhaustive unions and behavior-preserving refactors. |
 | [prune-dead](skills/prune-dead/SKILL.md) | Delete everything with no live path from a real entry point. |
 | [prune-tests](skills/prune-tests/SKILL.md) | Cut the test suite to the smallest set that kills every mutant it kills today. |
